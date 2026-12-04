@@ -1,0 +1,9 @@
+{
+  "firmware": { "build": 46, "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.0.0/multi_raw_esp.bin",
+                "sha256": "f8e62a6364fe28e5f6ac3ce8c9255a67d5ccce64d99089e9f9aea21562327466", "groesse": 1756384 },
+  "werkzeuge": [
+    { "bit": 0, "name": "MEGA-RAW", "konsole": "Mega Drive", "geraet": "Mega EverDrive PRO" },
+    { "bit": 1, "name": "DREAM-RAW", "konsole": "Dreamcast", "geraet": "Coder's Cable" },
+    { "bit": 3, "name": "RAW-SNES", "konsole": "SNES", "geraet": "FXPak Pro" }
+  ]
+}
