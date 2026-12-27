@@ -11,6 +11,7 @@
     { "bit": 0, "name": "MEGA-RAW", "konsole": "Mega Drive", "geraet": "Mega EverDrive PRO" },
     { "bit": 1, "name": "DREAM-RAW", "konsole": "Dreamcast", "geraet": "Coder's Cable" },
     { "bit": 2, "name": "RAW-TURN", "konsole": "Saturn", "geraet": "SAROO" },
-    { "bit": 3, "name": "RAW-SNES", "konsole": "SNES", "geraet": "FXPak Pro" }
+    { "bit": 3, "name": "RAW-SNES", "konsole": "SNES", "geraet": "FXPak Pro" },
+    { "bit": 4, "name": "RAW-NES", "konsole": "NES", "geraet": "EverDrive N8 PRO" }
   ]
 }
