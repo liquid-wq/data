@@ -1,12 +1,9 @@
 {
-  "einrichtung": { "build": 89, "version": "1.1.0" },
-  "firmware": { "build": 83, "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.1.0/multi_raw_esp.bin",
-                "sha256": "c411529c565cc31319cb8075be065ddeb2cf4150f445d502fa0b65aafb14a1ac", "groesse": 1856560 },
-  "vorherige": { "build": 58, "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.0.1/multi_raw_esp.bin",
-                  "sha256": "fb9974afaf6d0adcec5017257502ee48eebe52800df14c0992cb6356bc811e1e", "groesse": 1783712 },
-  "erprobung": { "ab_build": 109, "bis_build": 132, "build": 133, "version": "1.2.1",
-                 "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.2.1-test/multi_raw_esp_131.bin",
-                 "sha256": "6395e7002556865bd18e966f80a003cd25dfcd24edb8bbba3f0f94e721c3ae08", "groesse": 1851072 },
+  "einrichtung": { "build": 136, "version": "1.2.1" },
+  "firmware": { "build": 133, "version": "1.2.1", "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.2.1/multi_raw_esp.bin",
+                "sha256": "d15fe36c7cffe2f253716e91054305b025cf1de5eb7eafa70a2bdd09dd192bf2", "groesse": 1850704, "min_programm_build": 136 },
+  "vorherige": { "build": 83, "url": "https://github.com/liquid-wq/multi-raw-esp/releases/download/v1.1.0/multi_raw_esp.bin",
+                  "sha256": "c411529c565cc31319cb8075be065ddeb2cf4150f445d502fa0b65aafb14a1ac", "groesse": 1856560 },
   "werkzeuge": [
     { "bit": 0, "name": "MEGA-RAW", "konsole": "Mega Drive", "geraet": "Mega EverDrive PRO" },
     { "bit": 1, "name": "DREAM-RAW", "konsole": "Dreamcast", "geraet": "Coder's Cable" },
